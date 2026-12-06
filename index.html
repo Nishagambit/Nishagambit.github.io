@@ -1,67 +1,88 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b12">
-  <meta name="description" content="Advocate Portfolio Studio — create a thoughtful professional website for your legal practice.">
-  <title>Advocate Portfolio Studio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="Advocate Nisha Verma — Junior Advocate practising Civil and Criminal matters before the High Court of Madhya Pradesh (Indore Bench) and District and Sessions Court, Indore.">
+<title>Advocate Nisha Verma | Civil &amp; Criminal Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="module" src="https://www.ascii-magic.com/ascii/ascii.js"></script>
+<style>
+:root{--bg:#080b12;--surface:#0e1521;--surface2:#111c2b;--text:#edf2fa;--muted:#9aa8bb;--line:#253247;--accent:#a7cefa;--accent2:#8caee0;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+.nav{height:76px;padding:0 8vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:#080b12ed;backdrop-filter:blur(16px)}
+.brand{font:11px var(--mono);letter-spacing:.1em;color:var(--text)}.brand-mark{color:var(--accent);font-size:20px;margin-right:10px}.navlinks{display:flex;gap:28px;color:var(--muted);font:9px var(--mono);letter-spacing:.12em}.navlinks a:hover{color:var(--accent)}
+.hero{min-height:660px;padding:100px 12vw 95px;display:grid;grid-template-columns:1.08fr .92fr;gap:6vw;align-items:center;border-bottom:1px solid var(--line);position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 46%,#15243a55 0,transparent 48%)}
+.eyebrow,.section-label,.micro{font:10px var(--mono);letter-spacing:.16em;color:var(--muted)}.eyebrow:before{content:"";display:inline-block;width:24px;height:1px;background:var(--accent);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(55px,7vw,94px);line-height:.99;letter-spacing:-.075em;margin:28px 0 22px;font-weight:700}.name{display:block}.role{display:block;color:var(--accent);font-size:.48em;letter-spacing:-.035em;line-height:1.4;margin-top:14px;font-weight:500}
+.hero-copy{max-width:590px;color:#bdc9d9;font-size:15px;line-height:1.95}.court-line{margin-top:28px;color:var(--muted);font:10px/1.9 var(--mono);letter-spacing:.07em}
+.hero-art{height:390px;position:relative;border:1px solid #2b3d55;background:radial-gradient(ellipse at center,#172943 0,#0c1421 55%,#090e17 100%);display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 90px #0005}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #8db5e51c;border-radius:50%;width:76%;aspect-ratio:1;transform:rotate(-25deg) scaleY(.42)}.hero-art:after{width:57%;transform:rotate(35deg) scaleY(.42)}
+ascii-art{display:block;position:relative;z-index:1;max-width:100%;max-height:100%;font-size:10px;color:var(--accent)}.art-caption{position:absolute;bottom:16px;left:18px;z-index:2;color:#8296b0;font:8px var(--mono);letter-spacing:.14em}
+.scroll-note{position:absolute;bottom:25px;left:12vw;color:#63738a;font:8px var(--mono);letter-spacing:.15em}
+.section{padding:95px 12vw;border-bottom:1px solid var(--line)}.section-label{display:flex;align-items:center;gap:15px}.section-label span{color:var(--accent)}.section-label:after{content:"";height:1px;background:var(--line);flex:1}
+h2{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-.065em;margin:38px 0 24px;font-weight:600}h2 em{font-style:normal;color:var(--accent)}
+.about-text{max-width:820px;color:#c1ccda;font-size:17px;line-height:2}
+.practice-intro{max-width:650px;color:var(--muted);font-size:14px;line-height:1.85}
+.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:38px}
+.practice-card{min-height:220px;padding:30px;border:1px solid var(--line);background:linear-gradient(145deg,#111c2b,#0b111b);position:relative;transition:transform .25s,border-color .25s}.practice-card:hover{transform:translateY(-4px);border-color:#58779c}
+.card-index{font:10px var(--mono);color:var(--accent)}.practice-card h3{font-size:26px;letter-spacing:-.04em;margin:32px 0 12px}.practice-card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}.card-symbol{position:absolute;right:27px;top:24px;color:#6e8fb8;font:25px Georgia,serif;opacity:.75}
+.court-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:38px}.court-card{padding:27px;border-left:2px solid var(--accent);background:var(--surface)}.court-card .micro{color:var(--accent)}.court-card h3{font-size:18px;line-height:1.55;font-weight:500;margin:17px 0 0}
+.contact-section{background:radial-gradient(ellipse at 80% 80%,#14243a55,transparent 48%)}.contact-copy{max-width:620px;color:var(--muted);font-size:14px;line-height:1.9}
+.contact-mark{font:42px Georgia,serif;color:var(--accent);margin-top:35px}
+footer{padding:25px 8vw;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#718198;font:9px var(--mono);letter-spacing:.1em}
+@media(max-width:760px){.nav{height:68px;padding:0 6vw}.navlinks{gap:13px;font-size:8px}.hero{grid-template-columns:1fr;padding:78px 7vw 85px;gap:38px;min-height:0}.hero-art{height:270px}.scroll-note{left:7vw;bottom:22px}.section{padding:72px 7vw}.practice-grid,.court-grid{grid-template-columns:1fr}.practice-card{min-height:190px}h1{font-size:60px}footer{padding:22px 7vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.practice-card{transition:none}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">§</span> ADVOCATE <b>PORTFOLIO STUDIO</b></a>
-    <div class="top-status"><i></i> LIVE PREVIEW ENABLED</div>
-    <a class="top-link" href="portfolio.html" target="_blank" rel="noreferrer">OPEN SAMPLE SITE ↗</a>
-  </header>
-  <main class="studio">
-    <aside class="editor">
-      <div class="editor-heading"><div><span class="kicker">YOUR PROFESSIONAL PRESENCE</span><h1>Build your<br><em>legal profile.</em></h1></div><span class="step">01—05</span></div>
-      <p class="helper">Edit the details below. Your website preview updates as you type. Replace every sample field before publishing.</p>
-      <form id="profile-form">
-        <section class="field-group">
-          <div class="group-title"><span>01</span> IDENTITY</div>
-          <label>Display name<input id="name" value="Your Name" maxlength="70"></label>
-          <label>Professional title<input id="title" value="Advocate" maxlength="90"></label>
-          <label>Location<input id="location" value="City, State" maxlength="90"></label>
-          <label>Short introduction<textarea id="intro" rows="3" maxlength="260">A brief introduction about your legal practice and the people you assist.</textarea></label>
-        </section>
-        <section class="field-group">
-          <div class="group-title"><span>02</span> ABOUT</div>
-          <label>Professional overview<textarea id="about" rows="5" maxlength="650">Write a concise overview of your legal background, approach to practice, and professional interests. Keep it factual and in your own words.</textarea></label>
-        </section>
-        <section class="field-group">
-          <div class="group-title"><span>03</span> PRACTICE AREAS</div>
-          <p class="field-note">One area per line. Only list services you actually practise.</p>
-          <textarea id="practice" rows="5" maxlength="500">Practice Area One
-Practice Area Two
-Practice Area Three</textarea>
-        </section>
-        <section class="field-group">
-          <div class="group-title"><span>04</span> CONTACT</div>
-          <label>Email address<input id="email" type="email" placeholder="you@example.com"></label>
-          <label>Phone (optional)<input id="phone" type="tel" placeholder="+91 ..."></label>
-          <label>LinkedIn URL<input id="linkedin" type="url" placeholder="https://linkedin.com/in/..."></label>
-        </section>
-        <section class="field-group">
-          <div class="group-title"><span>05</span> VISUAL DIRECTION</div>
-          <label>Accent colour<select id="accent"><option value="#9bc9ff">Ice blue</option><option value="#a9a2ff">Blue violet</option><option value="#a9e6c2">Aurora green</option><option value="#d8bd88">Muted gold</option></select></label>
-          <label>Hero animation<select id="animation"><option value="spiral-galaxy">Spiral galaxy</option><option value="arctic-icebergs">Arctic icebergs</option><option value="starfield">Quiet starfield</option><option value="none">No animation</option></select></label>
-        </section>
-      </form>
-      <div class="editor-actions"><button class="btn secondary" id="reset" type="button">RESET SAMPLE</button><button class="btn primary" id="export" type="button">EXPORT WEBSITE ↗</button></div>
-      <p class="privacy-note">Your draft stays in this browser. Export creates a standalone HTML website; it does not publish automatically.</p>
-    </aside>
-    <section class="preview-area">
-      <div class="preview-toolbar"><div><span class="preview-dot"></span> WEBSITE PREVIEW</div><div class="preview-meta"><span>DESKTOP</span><span>RESPONSIVE</span><span>LIVE</span></div></div>
-      <div class="browser-frame"><div class="browser-bar"><div class="browser-controls"><i></i><i></i><i></i></div><div class="address">your-portfolio.site</div><span class="browser-menu">···</span></div><iframe id="preview" title="Live advocate portfolio website preview"></iframe></div>
-      <div class="preview-foot"><span>PREVIEW IS A SEPARATE PUBLIC-FACING WEBSITE</span><span>STUDIO / 001</span></div>
-    </section>
-  </main>
-  <footer><span>ADVOCATE PORTFOLIO STUDIO</span><span>BUILT FOR A CLEAR, CREDIBLE FIRST IMPRESSION.</span></footer>
+<header class="nav">
+<a class="brand" href="#home"><span class="brand-mark">§</span> NISHA VERMA</a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#practice">PRACTICE</a><a href="#courts">COURTS</a><a href="#contact">CONTACT</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+<div>
+<p class="eyebrow">LEGAL PROFESSIONAL PROFILE</p>
+<h1><span class="name">Nisha Verma</span><span class="role">Junior Advocate | Civil &amp; Criminal Practice</span></h1>
+<p class="hero-copy">Practicing before the High Court of Madhya Pradesh (Indore Bench) and District Court, Indore.</p>
+<p class="court-line">INDORE, MADHYA PRADESH<br>INDIA</p>
+</div>
+<div class="hero-art" aria-label="Abstract cosmic visual"><ascii-art piece="spiral-galaxy" look="dots"></ascii-art><span class="art-caption">A THOUGHTFUL APPROACH TO THE PRACTICE OF LAW</span></div>
+<div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+</section>
+<section class="section" id="about">
+<div class="section-label"><span>01</span> ABOUT</div>
+<h2>Professional <em>introduction.</em></h2>
+<p class="about-text">I am Nisha Verma, a Junior Advocate practicing Civil and Criminal matters at the High Court of Madhya Pradesh (Indore Bench) and the District Court, Indore.</p>
+</section>
+<section class="section" id="practice">
+<div class="section-label"><span>02</span> PRACTICE AREAS</div>
+<h2>Areas of <em>practice.</em></h2>
+<p class="practice-intro">My practice includes civil and criminal matters before the District Court and High Court at Indore.</p>
+<div class="practice-grid">
+<article class="practice-card"><span class="card-index">01 / CIVIL</span><span class="card-symbol">§</span><h3>Civil Law</h3><p>Practicing before the District Court and High Court, Indore.</p></article>
+<article class="practice-card"><span class="card-index">02 / CRIMINAL</span><span class="card-symbol">¶</span><h3>Criminal Law</h3><p>Practicing before the District Court and High Court, Indore.</p></article>
+</div>
+</section>
+<section class="section" id="courts">
+<div class="section-label"><span>03</span> COURTS OF PRACTICE</div>
+<h2>Courts of <em>practice.</em></h2>
+<div class="court-grid">
+<article class="court-card"><span class="micro">01 / HIGH COURT</span><h3>High Court of Madhya Pradesh<br>(Indore Bench)</h3></article>
+<article class="court-card"><span class="micro">02 / DISTRICT COURT</span><h3>District and Sessions Court, Indore</h3></article>
+</div>
+</section>
+<section class="section contact-section" id="contact">
+<div class="section-label"><span>04</span> CONTACT</div>
+<h2>Professional <em>enquiries.</em></h2>
+<p class="contact-copy">For professional enquiries, please use your established professional contact channels. Direct contact details can be added to this page whenever you choose to publish them.</p>
+<div class="contact-mark">§</div>
+</section>
+</main>
+<footer><span>© 2026 ADVOCATE NISHA VERMA</span><span>JUNIOR ADVOCATE · INDORE, MADHYA PRADESH</span></footer>
 </body>
 </html>
