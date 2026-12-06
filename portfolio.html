@@ -26,6 +26,7 @@ ascii-art{display:block;position:relative;z-index:1;max-width:100%;max-height:10
 .section{padding:95px 12vw;border-bottom:1px solid var(--line);position:relative;isolation:isolate;overflow:hidden}
 .section-art{position:absolute;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;opacity:.16;mask-image:linear-gradient(90deg,transparent 0%,#000 18%,#000 82%,transparent 100%)}
 .section-art ascii-art{display:block;width:100%;height:100%;max-width:none;max-height:none;font-size:12px;color:var(--accent)}
+.about-aurora{opacity:.28;justify-content:flex-end}.about-aurora ascii-art{width:72%;height:100%;font-size:11px}
 .section>*:not(.section-art){position:relative;z-index:1}.section-label{display:flex;align-items:center;gap:15px}.section-label span{color:var(--accent)}.section-label:after{content:"";height:1px;background:var(--line);flex:1}
 h2{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-.065em;margin:38px 0 24px;font-weight:600}h2 em{font-style:normal;color:var(--accent)}
 .about-text{max-width:820px;color:#c1ccda;font-size:17px;line-height:2}
@@ -60,7 +61,7 @@ footer{padding:25px 8vw;display:flex;justify-content:space-between;gap:16px;flex
 <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
 </section>
 <section class="section" id="about">
-<div class="section-art" aria-hidden="true"><ascii-art piece="northern-lights" look="dots" mono></ascii-art></div>
+<div class="section-art about-aurora" aria-hidden="true"><ascii-art piece="aurora-cabin-snowfall" look="dots"></ascii-art></div>
 <div class="section-label"><span>01</span> ABOUT</div>
 <h2>Professional <em>introduction.</em></h2>
 <p class="about-text">I am Nisha Verma, a Junior Advocate practicing Civil and Criminal matters at the High Court of Madhya Pradesh (Indore Bench) and the District Court, Indore.</p>
